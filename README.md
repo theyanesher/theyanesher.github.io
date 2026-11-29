@@ -2,7 +2,7 @@
 
 A single-page site: `index.html`, `style.css`, and the images in `images/`. Plain HTML and CSS, so there is no build step.
 
-Layout adapted from [Jon Barron](https://github.com/jonbarron/jonbarron.github.io) and [Shivam Sood](https://shivamsood.org/).
+Website template from [here](http://www.cs.berkeley.edu/~barron/) and [here](http://www.cs.cmu.edu/~dpathak/).
 
 ## Preview locally
 
