@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Theyanesh Eswaramoorthy Rajahkrishnan</title>
+    <meta name="author" content="Theyanesh Eswaramoorthy Rajahkrishnan">
+    <meta name="description" content="Theyanesh Eswaramoorthy Rajahkrishnan, undergraduate researcher at IIT Kharagpur and CMU R-PAD working on robot learning, reinforcement learning, and world models.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Keeps this page out of search results. This is not access control: anyone with the link can view it. -->
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,600;1,400&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <main class="page">
+
+      <!-- ===================== INTRO ===================== -->
+      <h1 class="name">Theyanesh Eswaramoorthy Rajahkrishnan</h1>
+
+      <header class="intro">
+        <div class="intro-photo">
+          <a href="images/photo.jpg"><img src="images/photo_crop.jpg" alt="Theyanesh Eswaramoorthy Rajahkrishnan" width="400" height="400"></a>
+        </div>
+        <div class="intro-bio">
+          <p>
+            Hi! I'm a senior at the Indian Institute of Technology (IIT) Kharagpur, studying Mechanical Engineering.
+            Throughout my undergraduate years, I've developed a strong interdisciplinary foundation spanning robotics, computer science, and mechanical engineering.
+            I'm currently spending a semester away at Carnegie Mellon University, where I work with <a href="https://davheld.github.io/">Prof. David Held</a> in the <a href="https://r-pad.github.io/">Robots Perceiving and Doing (R-PAD) Lab</a>.
+          </p>
+          <p>
+            At IIT Kharagpur, I'm a member of the <a href="http://www.agv.iitkgp.ac.in/">Autonomous Ground Vehicle (AGV.AI) Research Group</a>, advised by <a href="https://www.iitkgp.ac.in/department/MI/faculty/mi-dc">Prof. Debashish Chakravarty</a>.
+            During my junior year, I also had the opportunity to work with <a href="https://robotics.iiit.ac.in/faculty_mkrishna/">Prof. K. Madhava Krishna</a> at the <a href="https://robotics.iiit.ac.in/">Robotics Research Center (RRC)</a> at IIIT Hyderabad.
+          </p>
+          <p class="intro-links">
+            <a href="mailto:theyanesher@gmail.com">Email</a> &nbsp;|&nbsp;
+            <a href="mailto:theyanesher@kgpian.iitkgp.ac.in">Institute Email</a> &nbsp;|&nbsp;
+            <a href="https://scholar.google.com/citations?user=yYnDO6QAAAAJ&amp;hl=en">Google Scholar</a> &nbsp;|&nbsp;
+            <a href="https://github.com/theyanesher">GitHub</a> &nbsp;|&nbsp;
+            <a href="https://www.linkedin.com/in/theyanesher">LinkedIn</a> &nbsp;|&nbsp;
+            <a href="https://x.com/TheyaneshER">X</a>
+          </p>
+        </div>
+      </header>
+
+      <hr>
+
+      <!-- ===================== RESEARCH ===================== -->
+      <section>
+        <h2>Research</h2>
+        <p>
+          I'm interested in robot learning, reinforcement learning, and world models.
+          Much of my current work focuses on learning generalist robot policies that can adapt to new tasks, and on learning predictive representations of the world that are useful for making decisions.
+          I'm particularly interested in how robots can use prior experience and visual demonstrations to learn new behaviors with limited interaction.
+        </p>
+        <p>
+          Currently, I'm working on robot policies that take video demonstrations as prompts, and on object-centric world models for reinforcement learning at R-PAD.
+          More broadly, I'd like to understand how these approaches can help robots generalize to unfamiliar situations and acquire new skills through experience.
+        </p>
+      </section>
+
+      <hr>
+
+      <!-- ===================== RESEARCH & PUBLICATIONS ===================== -->
+      <section>
+        <h2>Research &amp; Publications</h2>
+        <div class="entries">
+
+          <article class="entry highlighted">
+            <div class="thumb">
+              <img src="images/gist.jpg" alt="GIST: pouring task">
+              <img class="after" src="https://gist-implicit-subgoal.github.io/assets/video/transition_pour.gif" alt="" loading="lazy">
+            </div>
+            <div>
+              <a href="https://gist-implicit-subgoal.github.io/" class="entry-title">GIST: Goals as Implicit Supervision at Training for Visuomotor Policy Learning</a>
+              <div class="entry-meta">
+                P. Bhowal, <strong>Theyanesh Eswaramoorthy Rajahkrishnan</strong>, J. Chang, <a href="https://sriramsk1999.github.io/">S. Krishna</a>, <a href="https://zackory.com/">Zackory Erickson</a>, <a href="https://davheld.github.io/">David Held</a><br>
+                <em>Under review at ICRA 2027</em>
+              </div>
+              <div class="entry-links"><a href="https://gist-implicit-subgoal.github.io/">webpage</a> | <a href="https://gist-implicit-subgoal.github.io/assets/GIST.pdf">pdf</a> | <a href="https://gist-implicit-subgoal.github.io/#rollouts">videos</a></div>
+              <p class="entry-desc">Learning end-to-end visuomotor policies can be challenging when tasks involve complex object interactions and intermediate goals. GIST introduces spatial subgoal prediction as an auxiliary training objective, guiding policies toward task-relevant regions without requiring explicit hierarchical control at deployment. This improves policy robustness and generalization while retaining the simplicity of end-to-end learning.</p>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="thumb contain">
+              <img src="https://swaminathansk.github.io/data/dcp.png" alt="Direction-Conditioned Policies">
+            </div>
+            <div>
+              <a href="https://arxiv.org/abs/2610.05087" class="entry-title">Direction-Conditioned Policies for Online Goal-Conditioned Reinforcement Learning</a>
+              <div class="entry-meta">
+                <a href="https://swaminathansk.github.io/">S K Swaminathan</a>, <strong>Theyanesh Eswaramoorthy Rajahkrishnan</strong>*, Damiya Gondha*, <a href="https://cse.iitkgp.ac.in/~aritrah/">Aritra Hazra</a><br>
+                <em>ICML 2026 Compositional Learning Workshop (Poster)</em>
+              </div>
+              <div class="entry-links"><a href="https://arxiv.org/abs/2610.05087">arXiv</a> | <a href="https://arxiv.org/pdf/2610.05087">pdf</a> | <a href="https://openreview.net/forum?id=WksFWDQXY6">OpenReview</a> | <a href="https://github.com/ApRL-IITKGP/direction-conditioned-policy">code</a></div>
+              <p class="entry-desc">Contrastive reinforcement learning learns representations of goal reachability, but policies typically operate on raw goals. DCP uses the direction and distance to previously visited states in representation space to guide exploration during training, and conditions directly on the final goal at deployment.</p>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="thumb">
+              <img src="images/pad_before.jpg" alt="Demonstration video with the demonstrator visible">
+              <img class="after" src="images/pad_after.jpg" alt="">
+            </div>
+            <div>
+              <span class="entry-title">One-Shot Video Prompting for Robot Manipulation by Any Demonstrator</span>
+              <div class="entry-meta">
+                Madhavan Iyengar, <strong>Theyanesh Eswaramoorthy Rajahkrishnan</strong>, <a href="https://taldatech.github.io/">Tal Daniel</a>, <a href="https://davheld.github.io/">David Held</a><br>
+                <em>Under review</em>
+              </div>
+              <p class="entry-desc">Language instructions often fail to fully capture a user's intent in complex manipulation tasks. We explore video demonstrations as an alternative way to prompt generalist robot policies. By erasing the demonstrator from the video and augmenting the prompts during training, PAD aims to enable cross-embodiment prompting using only unlabeled, unpaired robot teleoperation data.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="legend">* Equal contribution</p>
+      </section>
+
+      <hr>
+
+      <!-- ===================== PROJECTS ===================== -->
+      <section>
+        <h2>Projects</h2>
+        <div class="entries">
+
+          <article class="entry">
+            <div class="thumb">
+              <img src="images/swarm.gif" alt="Multi-robot navigation in a simulated warehouse">
+            </div>
+            <div>
+              <a href="https://swaminathansk.github.io/assets/projects/lmpc/lmpc-paper.pdf" class="entry-title">Centralized Intelligence for Dynamic Swarm Navigation</a>
+              <div class="entry-meta"><em>AGV.AI, Inter IIT Tech Meet 13.0, IIT Bombay, 2024</em> &nbsp;<span class="award">(Solo Gold)</span></div>
+              <div class="entry-links"><a href="https://swaminathansk.github.io/assets/projects/lmpc/lmpc-paper.pdf">report</a> | <a href="https://anonymous.4open.science/r/LMPC-183D/">code</a> | <a href="https://drive.google.com/file/d/1ZaZ38wU8JEv0yB1TTD7JmIYq7TV9XolR/view?usp=sharing">demos</a></div>
+              <p class="entry-desc">A centralized framework for safe and coordinated multi-robot exploration and navigation in dynamic environments, enabling multiple robots to operate in shared spaces while avoiding collisions. Developed for Inter IIT Tech Meet 13.0 at IIT Bombay (2024), securing the Solo Gold medal.</p>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="thumb">
+              <img src="images/rustee.gif" alt="Rack inventory rover driving autonomously">
+            </div>
+            <div>
+              <a href="https://swaminathansk.github.io/assets/projects/rustee/rustee-technical-documentation.pdf" class="entry-title">Autonomous Rover for Rack Inventory Management (Rustee)</a>
+              <div class="entry-meta"><em>Inter IIT Tech Meet 14.0, 2025</em></div>
+              <div class="entry-links"><a href="https://swaminathansk.github.io/assets/projects/rustee/rustee-technical-documentation.pdf">report</a> | <a href="https://swaminathansk.github.io/assets/projects/rustee/rustee-slides.pdf">slides</a> | <a href="videos/rustee-demo.mp4">demo</a></div>
+              <p class="entry-desc">An autonomous mobile robot for warehouse inventory management, developed through a cross-team collaboration at IIT Kharagpur. The system incorporates distributionally robust control barrier functions for safe navigation, optical-flow-based rack depth estimation, and autonomous inventory scanning. Developed for Inter IIT Tech Meet 14.0 (2025).</p>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="thumb">
+              <img src="images/roboracer.gif" alt="RoboRacer car driving autonomously in the AutoDRIVE simulator">
+            </div>
+            <div>
+              <a href="https://autodrive-ecosystem.github.io/competitions/roboracer-sim-racing-icra-2025/" class="entry-title">RoboRacer (F1Tenth) Autonomous Racing</a>
+              <div class="entry-meta"><em>AGV.AI, RoboRacer Sim Racing League @ ICRA 2025 and CDC 2024</em></div>
+              <div class="entry-links"><a href="https://autodrive-ecosystem.github.io/competitions/roboracer-sim-racing-icra-2025/">ICRA 2025 results</a> | <a href="https://autodrive-ecosystem.github.io/competitions/roboracer-sim-racing-cdc-2024/">CDC 2024 results</a></div>
+              <p class="entry-desc">An autonomous racing stack integrating localization, planning, and control for high-speed navigation. The project explores robust localization using LiDAR scan matching and invertible neural networks (LocalINN). Ranked first worldwide in the preliminaries and ninth in the finals of RoboRacer SimLeague at ICRA 2025.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <hr>
+
+      <!-- ===================== OUTSIDE RESEARCH ===================== -->
+      <section>
+        <h2>Outside Research</h2>
+        <p>
+          Outside of research, I enjoy horseback riding, playing tennis, and exploring new places.
+        </p>
+        <p>
+          When we're not reviewing papers at R-PAD, we're reviewing restaurants! Check out <a href="https://hebu24.github.io/rpad-dinner/">R-PAD Dinner</a>, where we benchmark Pittsburgh's food scene and occasionally issue strong rejects.
+        </p>
+      </section>
+
+      <footer class="site-footer">
+        Design adapted from <a href="https://jonbarron.info/">Jon Barron</a> and <a href="https://shivamsood.org/">Shivam Sood</a>.
+      </footer>
+    </main>
+
+    <script>
+      // On phones, tap a thumbnail to toggle its second image (hover does this on desktop).
+      document.querySelectorAll('.thumb .after').forEach(function(after) {
+        var entry = after.closest('.entry');
+        after.parentElement.addEventListener('click', function() {
+          entry.classList.toggle('hover-active');
+        });
+      });
+    </script>
+  </body>
+</html>

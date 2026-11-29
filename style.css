@@ -1,0 +1,243 @@
+/* Layout adapted from Jon Barron (jonbarron.info) and Shivam Sood (shivamsood.org). */
+
+:root {
+  --text: #000000;
+  --muted: #555555;
+  --accent: #1772d0;
+  --accent-hover: #f09228;
+  --highlight-bg: #fffbe3;
+  --award: #c64848;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--text);
+  font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: var(--accent-hover);
+}
+
+strong {
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px 32px;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  margin: 28px 0;
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ---------- Intro ---------- */
+
+.name {
+  margin: 8px 0 24px;
+  font-size: 38px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  grid-template-areas: "bio photo";
+  gap: 36px;
+  align-items: center;
+}
+
+.intro-bio {
+  grid-area: bio;
+}
+
+.intro-photo {
+  grid-area: photo;
+}
+
+.intro-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+.intro-links {
+  margin: 18px 0 0;
+  text-align: center;
+}
+
+/* ---------- Entries (papers and projects) ---------- */
+
+.entries {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 36px;
+  align-items: center;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.entry.highlighted {
+  background-color: var(--highlight-bg);
+}
+
+.entry-title {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.entry-meta {
+  margin-top: 4px;
+}
+
+/* Co-author names link to their pages but stay black. */
+.entry-meta a {
+  color: inherit;
+}
+
+.entry-meta a:hover,
+.entry-meta a:focus {
+  color: var(--accent-hover);
+}
+
+.entry-links {
+  margin-top: 10px;
+}
+
+.entry-desc {
+  margin: 10px 0 0;
+}
+
+.legend {
+  margin: 12px 10px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.award {
+  color: var(--award);
+  font-weight: 600;
+}
+
+/* ---------- Thumbnails (.after fades in on hover / tap) ---------- */
+
+.thumb {
+  position: relative;
+  width: 240px;
+  height: 160px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.thumb.contain img {
+  object-fit: contain;
+}
+
+.thumb .after {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+@media (hover: hover) {
+  .entry:hover .thumb .after {
+    opacity: 1;
+  }
+}
+
+.entry.hover-active .thumb .after {
+  opacity: 1;
+}
+
+.site-footer {
+  margin-top: 32px;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 700px) {
+  body {
+    font-size: 15px;
+  }
+
+  .name {
+    font-size: 32px;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    grid-template-areas: "photo" "bio";
+    gap: 12px;
+  }
+
+  .intro-photo img {
+    max-width: 220px;
+    margin: 0 auto;
+  }
+
+  .entry {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 8px 0;
+  }
+
+  .entry.highlighted {
+    padding: 10px;
+  }
+
+  .thumb {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    aspect-ratio: 3 / 2;
+  }
+}
